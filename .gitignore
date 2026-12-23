@@ -1,0 +1,5 @@
+*.o
+silkworm
+data/
+silkworm-state.bin
+frame0.ppm
